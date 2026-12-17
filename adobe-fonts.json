@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "version": "1.2",
+ "source": "adobe-fonts",
+ "commit": "4f24ea1fe8cfd63479ce64b318c78926d194e811",
+ "source_info": {
+  "id": "adobe-fonts",
+  "name": "Adobe Fonts (Open Source)",
+  "homepage": "https://github.com/adobe-fonts",
+  "curated": true,
+  "file_urls": [
+   "https://raw.githubusercontent.com/{repo}/{ref}/{path}",
+   "https://cdn.jsdelivr.net/gh/{repo}@{ref}/{path}"
+  ]
+ },
+ "repo": "adobe-fonts/source-han-mono",
+ "ref": "4f24ea1fe8cfd63479ce64b318c78926d194e811",
+ "languages": [
+  {
+   "id": "zh_Hans",
+   "name": "Chinese (Simplified)",
+   "autonym": "中文（简体，中国）",
+   "script": "Hans",
+   "population": 1265387866,
+   "historical": false
+  }
+ ],
+ "scripts": [
+  {
+   "id": "Hans",
+   "name": "Simplified Han"
+  },
+  {
+   "id": "Latn",
+   "name": "Latin"
+  }
+ ],
+ "samples": {
+  "Hans": {
+   "text": "鉴于对人类家庭所有成员的固有尊严及其平等的和不移的权利的承认,乃是世界自由、正义与和平的基础",
+   "method": "udhr",
+   "language": "zh_Hans"
+  },
+  "Latn": {
+   "text": "Whereas recognition of the inherent dignity",
+   "method": "udhr",
+   "language": "en_Latn"
+  }
+ },
+ "families": [
+  {
+   "family": "Source Han Mono SC",
+   "source": "adobe-fonts",
+   "designer": "Ryoko Nishizuka (Adobe)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.md",
+    "size": 4463,
+    "sha256": "0983abed9371adc8958c321bf8d8036324b4a2e8cc324682b0fe0c699e63a009"
+   },
+   "repo": "adobe-fonts/source-han-mono",
+   "ref": "4f24ea1fe8cfd63479ce64b318c78926d194e811",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "reserved_names": [
+    "Source"
+   ],
+   "files": [
+    {
+     "path": "Bold/OTC/SourceHanMonoSC-Bold.otf",
+     "size": 17782908,
+     "sha256": "7bead3459a3afe4bcf4ce353cf639c13d54d3381bdb6ecaf58572ef4dac05091",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Bold"
+     ]
+    },
+    {
+     "path": "Bold/OTC/SourceHanMonoSC-BoldIt.otf",
+     "size": 17779936,
+     "sha256": "aaa7155309ba6bc9e4f3d98af14e96b31234cf0a2c6c9f21e953546af40a4aaf",
+     "style": "italic",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-BoldIt"
+     ]
+    },
+    {
+     "path": "ExtraLight/OTC/SourceHanMonoSC-ExtraLight.otf",
+     "size": 15935836,
+     "sha256": "2b8c234ad2c3e1ecc8c4298d33f2927d824eab11686b5811402386e03a2dfa04",
+     "style": "normal",
+     "weight": 250,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-ExtraLight"
+     ]
+    },
+    {
+     "path": "ExtraLight/OTC/SourceHanMonoSC-ExtraLightIt.otf",
+     "size": 15932912,
+     "sha256": "a4f1d6fa9d8f2cb23d4ed8f96c02128cba2c3a817950f96515838b321cc72795",
+     "style": "italic",
+     "weight": 250,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-ExtraLightIt"
+     ]
+    },
+    {
+     "path": "Heavy/OTC/SourceHanMonoSC-Heavy.otf",
+     "size": 18365944,
+     "sha256": "9e4864ff8705d1a22d1b84754d41db3093e2189428912b530d05572214be4835",
+     "style": "normal",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Heavy"
+     ]
+    },
+    {
+     "path": "Heavy/OTC/SourceHanMonoSC-HeavyIt.otf",
+     "size": 18363016,
+     "sha256": "edb7d4406801f4d9323fde30dcd322aeeacc5d5b87598fbc89dde939719b1203",
+     "style": "italic",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-HeavyIt"
+     ]
+    },
+    {
+     "path": "Light/OTC/SourceHanMonoSC-Light.otf",
+     "size": 17058748,
+     "sha256": "05a961ea5bbd3fc45c43d128916fc820b4bcc5016de1ed55c9e9866321d45cbe",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Light"
+     ]
+    },
+    {
+     "path": "Light/OTC/SourceHanMonoSC-LightIt.otf",
+     "size": 17055828,
+     "sha256": "dd19300d38a01a58de3e21c3458505401913ceff88dac52869838c51326b7fcb",
+     "style": "italic",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-LightIt"
+     ]
+    },
+    {
+     "path": "Medium/OTC/SourceHanMonoSC-Medium.otf",
+     "size": 17284624,
+     "sha256": "c041398e1ba376442f27e8ea01a92ac5bc4e8cb762e9cccd2da1cc502c4df21b",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Medium"
+     ]
+    },
+    {
+     "path": "Medium/OTC/SourceHanMonoSC-MediumIt.otf",
+     "size": 17281704,
+     "sha256": "0c6fd9628a98984c919cd98de2bbb87284aa122728248c50402b8c26c6e6e2f0",
+     "style": "italic",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-MediumIt"
+     ]
+    },
+    {
+     "path": "Normal/OTC/SourceHanMonoSC-Normal.otf",
+     "size": 17136008,
+     "sha256": "131ef446a8ba42b63bbfd159fc542bc24881f04634129793bfa170654f952703",
+     "style": "normal",
+     "weight": 350,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Normal"
+     ]
+    },
+    {
+     "path": "Normal/OTC/SourceHanMonoSC-NormalIt.otf",
+     "size": 17133080,
+     "sha256": "acd09275cdc3a1331d2c15af712b97dd9a7d2a7323521700db3e369faa263a74",
+     "style": "italic",
+     "weight": 350,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-NormalIt"
+     ]
+    },
+    {
+     "path": "Regular/OTC/SourceHanMonoSC-Regular.otf",
+     "size": 17177936,
+     "sha256": "cecd1a14b948b8468389af021e1304d00a660d9e9c6b971aa322908d00edfe7a",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Regular"
+     ]
+    },
+    {
+     "path": "Regular/OTC/SourceHanMonoSC-RegularIt.otf",
+     "size": 17174976,
+     "sha256": "c1dc4893857b2ad8e6117b0ea6a52fdf506531414ccd19abe32c627156fd184b",
+     "style": "italic",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-RegularIt"
+     ]
+    }
+   ]
+  }
+ ]
+}

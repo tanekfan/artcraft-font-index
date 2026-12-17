@@ -1,0 +1,2185 @@
+{
+ "schema": 1,
+ "version": "1.2",
+ "source": "github-cjk",
+ "commit": "eccebceb28494b1bf41078fa568a6c6a4c1d92b6",
+ "source_info": {
+  "id": "github-cjk",
+  "name": "开源中文字体合集",
+  "homepage": "https://github.com/tanekfan/artcraft-font-index",
+  "curated": true,
+  "file_urls": [
+   "https://raw.githubusercontent.com/{repo}/{ref}/{path}",
+   "https://github.com/{repo}/releases/download/{ref}/{path}",
+   "https://cdn.jsdelivr.net/gh/{repo}@{ref}/{path}"
+  ]
+ },
+ "languages": [
+  {
+   "id": "zh_Hans",
+   "name": "Chinese (Simplified)",
+   "autonym": "中文（简体，中国）",
+   "script": "Hans",
+   "population": 1265387866,
+   "historical": false
+  }
+ ],
+ "scripts": [
+  {
+   "id": "Hans",
+   "name": "Simplified Han"
+  },
+  {
+   "id": "Latn",
+   "name": "Latin"
+  }
+ ],
+ "samples": {
+  "Hans": {
+   "text": "鉴于对人类家庭所有成员的固有尊严及其平等的和不移的权利的承认,乃是世界自由、正义与和平的基础",
+   "method": "udhr",
+   "language": "zh_Hans"
+  },
+  "Latn": {
+   "text": "Whereas recognition of the inherent dignity",
+   "method": "udhr",
+   "language": "en_Latn"
+  }
+ },
+ "families": [
+  {
+   "family": "ChangBanDianSong 16 SC",
+   "source": "github-cjk",
+   "designer": "yzdnn",
+   "categories": [
+    "SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4637,
+    "sha256": "40b328d200a05f92e68cdda6a6d3803ee58667521052428ad14cb3bde3e05230",
+    "repo": "yzdnn/ChangBanDianSong-16",
+    "ref": "main"
+   },
+   "repo": "yzdnn/ChangBanDianSong-16",
+   "ref": "v1.3.2",
+   "tags": [
+    "Serif"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "ChangBanDianSong-16-SC.ttf",
+     "size": 4402220,
+     "sha256": "24f0a0dd469f9a0a066ef1700b9754636c769ff37385e234312edcaa241dc4a2",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "ChangBanDianSong-16-SC"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Chill G Sans",
+   "source": "github-cjk",
+   "designer": "Warren2060",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4444,
+    "sha256": "f60049c03e1f9826f3fec19fe2d3d11c4c50b1625a8df41c0edb514dcebaab48",
+    "repo": "Warren2060/ChillGSans",
+    "ref": "main"
+   },
+   "repo": "Warren2060/ChillGSans",
+   "ref": "v1.102",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "ChillGSans_Medium.otf",
+     "size": 7959892,
+     "sha256": "93af461beb799901d597cefaf1f382667ad29230d042688803a405778a981383",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "ChillGSans_Medium"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW 975 Hei SC",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5485,
+    "sha256": "ffd8591c727408126ac1165204f22c339832f792241ca90e8f6f06a34da1e5f2",
+    "repo": "lxgw/975Hei",
+    "ref": "master"
+   },
+   "repo": "lxgw/975Hei",
+   "ref": "26.06.20",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGW975HeiSC-200W.ttf",
+     "size": 10102890,
+     "sha256": "9f1b87c3c5284127f8177aa514763a6477ea253b1ee4b059233a2b31be9b7ec0",
+     "style": "normal",
+     "weight": 200,
+     "axes": [],
+     "postscript": [
+      "LXGW975HeiSC-200W"
+     ]
+    },
+    {
+     "path": "LXGW975HeiSC-300W.ttf",
+     "size": 11181630,
+     "sha256": "520f912681a7b6cccf9b5005cc26171327ad35130d43d304524447517db6b0a9",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGW975HeiSC-300W"
+     ]
+    },
+    {
+     "path": "LXGW975HeiSC-400W.ttf",
+     "size": 10527274,
+     "sha256": "a66482e17172b4bf989bbf7e6cdaaaa83e5f15d6ff621ef9034bdbbef4ba0466",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGW975HeiSC-400W"
+     ]
+    },
+    {
+     "path": "LXGW975HeiSC-500W.ttf",
+     "size": 10461094,
+     "sha256": "798125d2b914418deabee1d0d6adda7e227e5f349eacd05b9fa1f73eb21b31b0",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGW975HeiSC-500W"
+     ]
+    },
+    {
+     "path": "LXGW975HeiSC-700W.ttf",
+     "size": 9868146,
+     "sha256": "2fc11d97c7ccf071605a89019f3bd66b4a64d47ed94a09c66c0af7ffd01c9861",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "LXGW975HeiSC-700W"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW 975 Yuan SC",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5560,
+    "sha256": "e9c4c62582807c250061e07ede99f4c0c7e1a7d536e621ec68d049f1f7ee0d81",
+    "repo": "lxgw/975Yuan",
+    "ref": "master"
+   },
+   "repo": "lxgw/975Yuan",
+   "ref": "26.07.26",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGW975YuanSC-400W.ttf",
+     "size": 14525950,
+     "sha256": "d14f5a453a221525f0db4887412712cbc03a84d0dc44ce2d22d51d1c136ed9a1",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGW975YuanSC-400W"
+     ]
+    },
+    {
+     "path": "LXGW975YuanSC-500W.ttf",
+     "size": 14877446,
+     "sha256": "f2ab724d799497b9eafed501528fbc15ba6987769b767ab450ee28f7b81bb4d8",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGW975YuanSC-500W"
+     ]
+    },
+    {
+     "path": "LXGW975YuanSC-700W.ttf",
+     "size": 14884594,
+     "sha256": "f392de4cba941f3c44c7770cfed7ac3c658b46b7e3a4b2546fe155010109d403",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "LXGW975YuanSC-700W"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW Bright GB",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 6208,
+    "sha256": "f7fbd8fcac0beedcb91d66117cf5465681648cfc4adc07c4663379eec15b7bbe",
+    "repo": "lxgw/LxgwBright",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-Italic.ttf",
+     "size": 14709244,
+     "sha256": "f60dec736a9625a220bb0b7eba3aab67504cf487fb3a0cba395221a862f8a585",
+     "style": "italic",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Italic"
+     ]
+    },
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-Light.ttf",
+     "size": 14289780,
+     "sha256": "b4cdb07d2f5f6dcd6bc39bf7574657a07f5a487c9cbfeaeb3f307dac92fdb881",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Light"
+     ]
+    },
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-LightItalic.ttf",
+     "size": 14942800,
+     "sha256": "b61eda8808a89c17a51a745a36ade3884760eff1c93fcf3bcec9ef3bd732341f",
+     "style": "italic",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Light-Italic"
+     ]
+    },
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-Medium.ttf",
+     "size": 13834108,
+     "sha256": "2f1ee9f67034eaea232fa09f82a24dac54102143d293bd7ab7af53174bca5810",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Medium"
+     ]
+    },
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-MediumItalic.ttf",
+     "size": 14780176,
+     "sha256": "2c6e8eee36611517edc00f3c68f1d10a9189a4748f0c41c9d255d1ebb965b174",
+     "style": "italic",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Medium-Italic"
+     ]
+    },
+    {
+     "path": "fonts/lxgw-bright-gb/LXGWBrightGB-Regular.ttf",
+     "size": 13859080,
+     "sha256": "f0f4ae82cd3dc61390fe9a8fb59692392632b91523f742bd486a9d0de1c13e5b",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGW-Bright-GB-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5171,
+    "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+    "repo": "lxgw/LxgwWenKai",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai",
+   "ref": "v1.530",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKai-Light.ttf",
+     "size": 28625516,
+     "sha256": "9a50e3f0f51fad60d68152d5191bce1a495bfc4b9ceb1cee24833835511d1dca",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKai-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKai-Medium.ttf",
+     "size": 25800076,
+     "sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKai-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKai-Regular.ttf",
+     "size": 25928940,
+     "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKai-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai GB",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5173,
+    "sha256": "a8aa32c38a3402ba4e40fb6d39c913300dd4a0336290dce5c14e3a2f9308d092",
+    "repo": "lxgw/LxgwWenKaiGB",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKaiGB",
+   "ref": "v1.530",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiGB-Light.ttf",
+     "size": 27609656,
+     "sha256": "cb103ddeb565682569cf429c35d4b61536b40a0c9c903a48d178b87ea7847310",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiGB-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiGB-Medium.ttf",
+     "size": 26162776,
+     "sha256": "6d30174e433f33c582f6dc2e221aea0d53ca70f2f6ee12929bb60577bb24cc73",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiGB-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiGB-Regular.ttf",
+     "size": 26170696,
+     "sha256": "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiGB-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai GB Screen",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 6027,
+    "sha256": "ba38832f9d7e0ad601a1ab90d58f251ba957532885ef80dca050a611962fd8b6",
+    "repo": "lxgw/LxgwWenKai-Screen",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Screen",
+   "ref": "v1.530",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiGBScreen.ttf",
+     "size": 26456786,
+     "sha256": "0df4009ac9dce6eb3b8cb4c4e90de67bb9745e8992a255c03a58dd5fe3f1e503",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiGBScreen"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Lite",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5176,
+    "sha256": "0333a85fe077b6849f8e417acc44e8bd879442ceb681e271acf93e2d57fd4e2e",
+    "repo": "lxgw/LxgwWenKai-Lite",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Lite",
+   "ref": "v1.530",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiLite-Light.ttf",
+     "size": 15670668,
+     "sha256": "36aea9aea4d6029d89ba7665e147bdc78a7485088c03e6dd300055256ce99563",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiLite-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiLite-Medium.ttf",
+     "size": 13801408,
+     "sha256": "9282063131640c9558a102560cf6d6f8ecc4bb441e74f2bcff032ce4786238d0",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiLite-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiLite-Regular.ttf",
+     "size": 13949472,
+     "sha256": "f799a538a3355877e597a0ae04050e897932c9ae7689eb9227c2953c5dd549ea",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiLite-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Mono",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5171,
+    "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+    "repo": "lxgw/LxgwWenKai",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai",
+   "ref": "v1.530",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiMono-Light.ttf",
+     "size": 28645564,
+     "sha256": "b3144f534329d6b17188967d3843fb479cef1aa59949e976186d2d6015e3bc01",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMono-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMono-Medium.ttf",
+     "size": 25864536,
+     "sha256": "87edc1b6e2a5a6aae1f91b0a600538f3b2924e0f69c0080b97e50cd6f8763546",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMono-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMono-Regular.ttf",
+     "size": 25957300,
+     "sha256": "895ce1d2fa00d5ca3bec0329d38e3190454f4b5fa7b4733f491c419faf9753a1",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMono-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Mono GB",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5173,
+    "sha256": "a8aa32c38a3402ba4e40fb6d39c913300dd4a0336290dce5c14e3a2f9308d092",
+    "repo": "lxgw/LxgwWenKaiGB",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKaiGB",
+   "ref": "v1.530",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiMonoGB-Light.ttf",
+     "size": 27630272,
+     "sha256": "ca0963dc4c644d615b0ea97332044e39803d4b32ef76c079d2734883e2c6ce17",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoGB-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMonoGB-Medium.ttf",
+     "size": 26189908,
+     "sha256": "34d96d3858ba2c89732e2517f08b236e56047171e82ba0e18f2db7e2921759bc",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoGB-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMonoGB-Regular.ttf",
+     "size": 26198796,
+     "sha256": "4baa9679b0aae3983a8b03c49f5cccce796b503b95e900120e8e6f3c07a6519c",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoGB-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Mono GB Screen",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 6027,
+    "sha256": "ba38832f9d7e0ad601a1ab90d58f251ba957532885ef80dca050a611962fd8b6",
+    "repo": "lxgw/LxgwWenKai-Screen",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Screen",
+   "ref": "v1.530",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiMonoGBScreen.ttf",
+     "size": 26375494,
+     "sha256": "2cda8fb9db28d5b3f8928e464e4a7be9d137fab6e93acd04441b0358ce0c3b26",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoGBScreen"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Mono Lite",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5176,
+    "sha256": "0333a85fe077b6849f8e417acc44e8bd879442ceb681e271acf93e2d57fd4e2e",
+    "repo": "lxgw/LxgwWenKai-Lite",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Lite",
+   "ref": "v1.530",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiMonoLite-Light.ttf",
+     "size": 15690688,
+     "sha256": "21c360bb2fdaa5df397f44309578713d2c1c0be51bba8691f38ee47af3ff9465",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoLite-Light"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMonoLite-Medium.ttf",
+     "size": 13864520,
+     "sha256": "593fb8f7243b31b4da86e8bfc0a329aa60e5aeef3c1510912ca83f285cf09bba",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoLite-Medium"
+     ]
+    },
+    {
+     "path": "LXGWWenKaiMonoLite-Regular.ttf",
+     "size": 13977916,
+     "sha256": "fcdac2729fab750009af0046b23c5bb6f3a351658adb76ef6f28fdf57037d1c2",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoLite-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Mono Screen",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 6027,
+    "sha256": "ba38832f9d7e0ad601a1ab90d58f251ba957532885ef80dca050a611962fd8b6",
+    "repo": "lxgw/LxgwWenKai-Screen",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Screen",
+   "ref": "v1.530",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiMonoScreen.ttf",
+     "size": 26050966,
+     "sha256": "5588b8631e47250b335dd049907b823845ef709af625ff33bafe3ec98b48d71f",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiMonoScreen"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW WenKai Screen",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 6027,
+    "sha256": "ba38832f9d7e0ad601a1ab90d58f251ba957532885ef80dca050a611962fd8b6",
+    "repo": "lxgw/LxgwWenKai-Screen",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwWenKai-Screen",
+   "ref": "v1.530",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWWenKaiScreen.ttf",
+     "size": 26095590,
+     "sha256": "abd13364163e3cd84372b333f2fdcee9efb848634668f1c0ce5788dcd059ee61",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWWenKaiScreen"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "LXGW ZhenKai Slab GB",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 5361,
+    "sha256": "1ee66a22ddfa5241d407a5fd9a2ba666c4de5700f17182d5ee729e0434e7b42d",
+    "repo": "lxgw/LxgwZhenKai",
+    "ref": "main"
+   },
+   "repo": "lxgw/LxgwZhenKai",
+   "ref": "v0.828",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "LXGWZhenKaiSlabGB-Regular.ttf",
+     "size": 17457748,
+     "sha256": "0080f74d986f5f232bad9815c947fa68916edcf17c3ffbaf6a2f72021312034c",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "LXGWZhenKaiSlabGB-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Min Sans",
+   "source": "github-cjk",
+   "designer": "poposnail61",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE",
+    "size": 4450,
+    "sha256": "4f5c7db452f6f49c91e5f1f1c1b49a4e5bc536ba949138652a593c4184305afc",
+    "repo": "poposnail61/min-sans",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/min-sans/MinSans-Black.otf",
+     "size": 3760420,
+     "sha256": "68502c17e59f21d0fcf7b9d88d90539bfb39e86e3c496bb83e24115b80c8e045",
+     "style": "normal",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "MinSans-Black"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-Bold.otf",
+     "size": 3827692,
+     "sha256": "140588bb0f5c5e1c7ab796cac661a9d15bebfd3e245ab1411f7d705d8f0692b3",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "MinSans-Bold"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-ExtraBold.otf",
+     "size": 3861740,
+     "sha256": "0c1faa984ac41a3def26935b5171862f1474c9f48e67bf2ef270714b7ed0f663",
+     "style": "normal",
+     "weight": 800,
+     "axes": [],
+     "postscript": [
+      "MinSans-ExtraBold"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-ExtraLight.otf",
+     "size": 3792576,
+     "sha256": "d4ba951fd8e383dad8db357913689f3248082bbac5f03e4f9e31063019c22900",
+     "style": "normal",
+     "weight": 200,
+     "axes": [],
+     "postscript": [
+      "MinSans-ExtraLight"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-Light.otf",
+     "size": 3807636,
+     "sha256": "c6744e4f215bb5135619f9128d97e11bbba90ba6d493de5b2c73c4851e02d2f9",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "MinSans-Light"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-Medium.otf",
+     "size": 3783932,
+     "sha256": "228929934e4a5d3524d14d2d476eeeb1288067c8b0493bcb9908f5abc27e2177",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "MinSans-Medium"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-Regular.otf",
+     "size": 3807152,
+     "sha256": "2bf954e26b4e32d1c35056c5ddc35e9cb6e526b44f91d5fa9a8d26db7d997d0e",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "MinSans-Regular"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-SemiBold.otf",
+     "size": 3810304,
+     "sha256": "3ae6c634f64084c662beb7881a0f11b0663877831f8e8d8b713ac729a800fb19",
+     "style": "normal",
+     "weight": 600,
+     "axes": [],
+     "postscript": [
+      "MinSans-SemiBold"
+     ]
+    },
+    {
+     "path": "fonts/min-sans/MinSans-Thin.otf",
+     "size": 3489352,
+     "sha256": "6c212ca983fbb74da06e567f7ff54b55975fd6c626f5576a8cb9d1285e963be3",
+     "style": "normal",
+     "weight": 100,
+     "axes": [],
+     "postscript": [
+      "MinSans-Thin"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Moon Stars Kai",
+   "source": "github-cjk",
+   "designer": "GuiWonder",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.txt",
+    "size": 4302,
+    "sha256": "e564f06d018e7b95bc3594c96a17f1d41865af4038c375e7aa974dd69df38602",
+    "repo": "GuiWonder/MoonStarsKai",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/moon-stars-kai/MoonStarsKai-Bold.ttf",
+     "size": 19426828,
+     "sha256": "21f3853a6e054bd691327a340a6b66567191378cf0e9ec4592bdd06179a285b1",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "MoonStarsKai-Bold"
+     ]
+    },
+    {
+     "path": "fonts/moon-stars-kai/MoonStarsKai-Light.ttf",
+     "size": 19573712,
+     "sha256": "244b889c5435c45d83e9f0b96818670f0ca14e179bdc19080494975e7d27930a",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "MoonStarsKai-Light"
+     ]
+    },
+    {
+     "path": "fonts/moon-stars-kai/MoonStarsKai-Regular.ttf",
+     "size": 19410420,
+     "sha256": "c1e947611aa384cc995f9b154acd6379ede11eab131b3eded76a30e9ffb68684",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "MoonStarsKai-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Sarasa Gothic SC",
+   "source": "github-cjk",
+   "designer": "be5invis",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE",
+    "size": 4702,
+    "sha256": "32c932e0dbae4f6e6386964bbc2d04178707665a05ca65cf636241af13d50a53",
+    "repo": "be5invis/Sarasa-Gothic",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-Bold.ttf",
+     "size": 23892196,
+     "sha256": "eb06427797a5e384baf9b5b4872643d20f928d7efed40f91b67c38fcded2cff6",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Bold"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-BoldItalic.ttf",
+     "size": 24682800,
+     "sha256": "3cb964fab8073bef5bc8672e3652a0b50f07c6f854eb3e1b77be865052817583",
+     "style": "italic",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Bold-Italic"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-ExtraLight.ttf",
+     "size": 24072868,
+     "sha256": "8a3236434fbd48e09a291da1b8c91960e9012d393fd517e92f4d5f017ee9c194",
+     "style": "normal",
+     "weight": 200,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-ExtraLight"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-ExtraLightItalic.ttf",
+     "size": 24869364,
+     "sha256": "6cfde4ec4bdd7e7c0f308f444df33a820a8aaded6f0cfc30ff145f5da2c038bf",
+     "style": "italic",
+     "weight": 200,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-ExtraLight-Italic"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-Italic.ttf",
+     "size": 24838768,
+     "sha256": "ad7c743b494476ce2d8502231690ba5932b355aea58b6814514ffac727e790d6",
+     "style": "italic",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Italic"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-Light.ttf",
+     "size": 24153740,
+     "sha256": "8289904eed89fabb1c4f39a02a0d6f376ca30d9b2cad2404378fc149711a8d94",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Light"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-LightItalic.ttf",
+     "size": 24950308,
+     "sha256": "ff4cd2e8883ed7e850b77f1a0056e775327aa4fe29264bbc33b6cbf2ee33c679",
+     "style": "italic",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Light-Italic"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-Regular.ttf",
+     "size": 24047784,
+     "sha256": "9b5be484045c34fa9e606963cc44a2ee6bd57417e5056d5dd5daf074ab02082c",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-Regular"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-SemiBold.ttf",
+     "size": 23974324,
+     "sha256": "2de127f040d9dfa1e7b71f10abc5af0ed85555e689d84f7b0b3f53364926aaa0",
+     "style": "normal",
+     "weight": 600,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-SemiBold"
+     ]
+    },
+    {
+     "path": "fonts/sarasa-gothic-sc/SarasaGothicSC-SemiBoldItalic.ttf",
+     "size": 24767244,
+     "sha256": "bd8a32b457dd01c106a3358e274ced6f7f940e952f090f19d9ed013d45a9ec33",
+     "style": "italic",
+     "weight": 600,
+     "axes": [],
+     "postscript": [
+      "Sarasa-Gothic-SC-SemiBold-Italic"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Shanggu Sans SC",
+   "source": "github-cjk",
+   "designer": "GuiWonder",
+   "categories": [
+    "SANS_SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.txt",
+    "size": 4302,
+    "sha256": "e564f06d018e7b95bc3594c96a17f1d41865af4038c375e7aa974dd69df38602",
+    "repo": "GuiWonder/Shanggu",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Sans"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Bold.ttf",
+     "size": 13240188,
+     "sha256": "64504a0e31847aecee7d32fabdca302294bb3aab588c1b0f20e5b77900bedf0b",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Bold"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-ExtraLight.ttf",
+     "size": 13605176,
+     "sha256": "fd9449f88ac51d0592bafbf46a56f737a34d9cc3991514c11038a318ab2d6c65",
+     "style": "normal",
+     "weight": 250,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-ExtraLight"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Heavy.ttf",
+     "size": 13173392,
+     "sha256": "7ff239374f926935406ebe0b4cece56e58eb91d6bc766925d5ac0a128b6d7cdd",
+     "style": "normal",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Heavy"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Light.ttf",
+     "size": 13545708,
+     "sha256": "d27ea54a6df4df651f127ca18c68031c51e7279a40513b80b0dada58122375e2",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Light"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Medium.ttf",
+     "size": 13334496,
+     "sha256": "792073828d01b8d05ea7703017fbb831f78f283874157f1ded5ac972610ecd94",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Medium"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Normal.ttf",
+     "size": 13473768,
+     "sha256": "134b9f7ab4ed15b29afa52601e7a68c8903d5a0b3f549081f07eb4ce9db9bb43",
+     "style": "normal",
+     "weight": 350,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Normal"
+     ]
+    },
+    {
+     "path": "fonts/shanggu-sans-sc/ShangguSansSC-Regular.ttf",
+     "size": 13430088,
+     "sha256": "cd21bb08cbf710fa2116ebfb3dada1e01142c0769d92d6c365ed27dca33c2a46",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "ShangguSansSC-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Smiley Sans",
+   "source": "github-cjk",
+   "designer": "atelierAnchor",
+   "categories": [
+    "DISPLAY"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE",
+    "size": 4422,
+    "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72",
+    "repo": "atelier-anchor/smiley-sans",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Display"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/smiley-sans/SmileySans-Oblique.ttf",
+     "size": 2629764,
+     "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4",
+     "style": "italic",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "SmileySans-Oblique"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Source Han Mono SC",
+   "source": "github-cjk",
+   "designer": "Ryoko Nishizuka (Adobe)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.md",
+    "size": 4463,
+    "sha256": "0983abed9371adc8958c321bf8d8036324b4a2e8cc324682b0fe0c699e63a009"
+   },
+   "repo": "adobe-fonts/source-han-mono",
+   "ref": "4f24ea1fe8cfd63479ce64b318c78926d194e811",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "reserved_names": [
+    "Source"
+   ],
+   "files": [
+    {
+     "path": "Bold/OTC/SourceHanMonoSC-Bold.otf",
+     "size": 17782908,
+     "sha256": "7bead3459a3afe4bcf4ce353cf639c13d54d3381bdb6ecaf58572ef4dac05091",
+     "style": "normal",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Bold"
+     ]
+    },
+    {
+     "path": "Bold/OTC/SourceHanMonoSC-BoldIt.otf",
+     "size": 17779936,
+     "sha256": "aaa7155309ba6bc9e4f3d98af14e96b31234cf0a2c6c9f21e953546af40a4aaf",
+     "style": "italic",
+     "weight": 700,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-BoldIt"
+     ]
+    },
+    {
+     "path": "ExtraLight/OTC/SourceHanMonoSC-ExtraLight.otf",
+     "size": 15935836,
+     "sha256": "2b8c234ad2c3e1ecc8c4298d33f2927d824eab11686b5811402386e03a2dfa04",
+     "style": "normal",
+     "weight": 250,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-ExtraLight"
+     ]
+    },
+    {
+     "path": "ExtraLight/OTC/SourceHanMonoSC-ExtraLightIt.otf",
+     "size": 15932912,
+     "sha256": "a4f1d6fa9d8f2cb23d4ed8f96c02128cba2c3a817950f96515838b321cc72795",
+     "style": "italic",
+     "weight": 250,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-ExtraLightIt"
+     ]
+    },
+    {
+     "path": "Heavy/OTC/SourceHanMonoSC-Heavy.otf",
+     "size": 18365944,
+     "sha256": "9e4864ff8705d1a22d1b84754d41db3093e2189428912b530d05572214be4835",
+     "style": "normal",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Heavy"
+     ]
+    },
+    {
+     "path": "Heavy/OTC/SourceHanMonoSC-HeavyIt.otf",
+     "size": 18363016,
+     "sha256": "edb7d4406801f4d9323fde30dcd322aeeacc5d5b87598fbc89dde939719b1203",
+     "style": "italic",
+     "weight": 900,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-HeavyIt"
+     ]
+    },
+    {
+     "path": "Light/OTC/SourceHanMonoSC-Light.otf",
+     "size": 17058748,
+     "sha256": "05a961ea5bbd3fc45c43d128916fc820b4bcc5016de1ed55c9e9866321d45cbe",
+     "style": "normal",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Light"
+     ]
+    },
+    {
+     "path": "Light/OTC/SourceHanMonoSC-LightIt.otf",
+     "size": 17055828,
+     "sha256": "dd19300d38a01a58de3e21c3458505401913ceff88dac52869838c51326b7fcb",
+     "style": "italic",
+     "weight": 300,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-LightIt"
+     ]
+    },
+    {
+     "path": "Medium/OTC/SourceHanMonoSC-Medium.otf",
+     "size": 17284624,
+     "sha256": "c041398e1ba376442f27e8ea01a92ac5bc4e8cb762e9cccd2da1cc502c4df21b",
+     "style": "normal",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Medium"
+     ]
+    },
+    {
+     "path": "Medium/OTC/SourceHanMonoSC-MediumIt.otf",
+     "size": 17281704,
+     "sha256": "0c6fd9628a98984c919cd98de2bbb87284aa122728248c50402b8c26c6e6e2f0",
+     "style": "italic",
+     "weight": 500,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-MediumIt"
+     ]
+    },
+    {
+     "path": "Normal/OTC/SourceHanMonoSC-Normal.otf",
+     "size": 17136008,
+     "sha256": "131ef446a8ba42b63bbfd159fc542bc24881f04634129793bfa170654f952703",
+     "style": "normal",
+     "weight": 350,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Normal"
+     ]
+    },
+    {
+     "path": "Normal/OTC/SourceHanMonoSC-NormalIt.otf",
+     "size": 17133080,
+     "sha256": "acd09275cdc3a1331d2c15af712b97dd9a7d2a7323521700db3e369faa263a74",
+     "style": "italic",
+     "weight": 350,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-NormalIt"
+     ]
+    },
+    {
+     "path": "Regular/OTC/SourceHanMonoSC-Regular.otf",
+     "size": 17177936,
+     "sha256": "cecd1a14b948b8468389af021e1304d00a660d9e9c6b971aa322908d00edfe7a",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-Regular"
+     ]
+    },
+    {
+     "path": "Regular/OTC/SourceHanMonoSC-RegularIt.otf",
+     "size": 17174976,
+     "sha256": "c1dc4893857b2ad8e6117b0ea6a52fdf506531414ccd19abe32c627156fd184b",
+     "style": "italic",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "SourceHanMonoSC-RegularIt"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Tiejili SC",
+   "source": "github-cjk",
+   "designer": "Buernia",
+   "categories": [
+    "DISPLAY"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE",
+    "size": 4452,
+    "sha256": "9da4f114a2572c7c971fe57ae9bcf0e5d5838c01879c4b9d5f8c0efcddc64837",
+    "repo": "Buernia/Tiejili",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Display"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/tiejili-sc/TiejiliSC-Regular.ttf",
+     "size": 5801128,
+     "sha256": "a62b797d8a3b283791700c7b1a476dda34d11843b68bcde39960db78d22052d8",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "TiejiliSC-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "WenJin Mincho Plane 0",
+   "source": "github-cjk",
+   "designer": "Takushun Wu",
+   "categories": [
+    "SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.md",
+    "size": 5356,
+    "sha256": "3f47d592920dbb67d90e2b248b26295703b3892cfeec465f1814fd71b2e902ef",
+    "repo": "takushun-wu/WenJinMincho",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Serif"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/wenjin-mincho-p0/WenJinMinchoP0-Regular.ttf",
+     "size": 21796432,
+     "sha256": "dcfba47ed994c4326bc9e36f2a1d9b6ebf9272a19841b7b50a5a489f259351b9",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "WenJinMinchoP0-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "WenJin Mincho Plane 2",
+   "source": "github-cjk",
+   "designer": "Takushun Wu",
+   "categories": [
+    "SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.md",
+    "size": 5356,
+    "sha256": "3f47d592920dbb67d90e2b248b26295703b3892cfeec465f1814fd71b2e902ef",
+    "repo": "takushun-wu/WenJinMincho",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Serif"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/wenjin-mincho-p2/WenJinMinchoP2-Regular.ttf",
+     "size": 29162736,
+     "sha256": "f15903a01ebf4c2cad9406721484284916458f1cf7ccdaa9845c941890cd7772",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "WenJinMinchoP2-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "WenJin Mincho Plane 3",
+   "source": "github-cjk",
+   "designer": "Takushun Wu",
+   "categories": [
+    "SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.md",
+    "size": 5356,
+    "sha256": "3f47d592920dbb67d90e2b248b26295703b3892cfeec465f1814fd71b2e902ef",
+    "repo": "takushun-wu/WenJinMincho",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Serif"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/wenjin-mincho-p3/WenJinMinchoP3-Regular.ttf",
+     "size": 6050252,
+     "sha256": "847078e7481fc6d986f64db9296f76008e44f13c4fce65fafa262bda3ec968ee",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "WenJinMinchoP3-Regular"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Xiaolai",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4432,
+    "sha256": "0df7e09be4c2c850a48bd8beb9cd64b343aad49cd5d3f6cfb2ad2e3d28a56ca4",
+    "repo": "lxgw/kose-font",
+    "ref": "master"
+   },
+   "repo": "lxgw/kose-font",
+   "ref": "v3.126",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "Xiaolai-Regular.ttf",
+     "size": 22220806,
+     "sha256": "e2f68daf0e72777a8cf58bc83de1b98634b251e537ddbfca24b0ae50d1802da2",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "Xiaolai"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Xiaolai Mono",
+   "source": "github-cjk",
+   "designer": "LXGW (落霞孤鹜)",
+   "categories": [
+    "MONOSPACE"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4432,
+    "sha256": "0df7e09be4c2c850a48bd8beb9cd64b343aad49cd5d3f6cfb2ad2e3d28a56ca4",
+    "repo": "lxgw/kose-font",
+    "ref": "master"
+   },
+   "repo": "lxgw/kose-font",
+   "ref": "v3.126",
+   "tags": [
+    "Monospace"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "XiaolaiMono-Regular.ttf",
+     "size": 22199284,
+     "sha256": "802b658db492e02ae5b659f5b56d7d4ef8f77609515bdcc82f462ae912888c33",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "XiaolaiMono"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "YShiNewPen-Shuti",
+   "source": "github-cjk",
+   "designer": "Steve-Yuu",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4555,
+    "sha256": "7053f85baad56f157aad86bf2fe64e42935394b9ddc0c166b6296bfc88054010",
+    "repo": "Steve-Yuu/YshiPen-Shuti",
+    "ref": "main"
+   },
+   "repo": "Steve-Yuu/YshiPen-Shuti",
+   "ref": "v1.401",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "YShiNewPenShuti-Regular.ttf",
+     "size": 19912088,
+     "sha256": "6e7337fba812490eb5310400ba3f55e944a8e96ce7447f2567d24cc0960332cb",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "YShiNewPenShuti"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "YShiNewPen-ShutiMN",
+   "source": "github-cjk",
+   "designer": "Steve-Yuu",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4555,
+    "sha256": "7053f85baad56f157aad86bf2fe64e42935394b9ddc0c166b6296bfc88054010",
+    "repo": "Steve-Yuu/YshiPen-Shuti",
+    "ref": "main"
+   },
+   "repo": "Steve-Yuu/YshiPen-Shuti",
+   "ref": "v1.401",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "YShiNewPenShutiMN-Regular.ttf",
+     "size": 20191148,
+     "sha256": "10fd16cbeca3decbd8c60f157203c8ee42f6dd66904287745077f84232daa344",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "YShiNewPenShutiMN"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "YshiPen-ShutiCL",
+   "source": "github-cjk",
+   "designer": "Steve-Yuu",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4555,
+    "sha256": "7053f85baad56f157aad86bf2fe64e42935394b9ddc0c166b6296bfc88054010",
+    "repo": "Steve-Yuu/YshiPen-Shuti",
+    "ref": "main"
+   },
+   "repo": "Steve-Yuu/YshiPen-Shuti",
+   "ref": "v1.401",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "YshiPenShutiCL-Regular.ttf",
+     "size": 22920600,
+     "sha256": "7501accb71b9388c1b3f64220c903b302868ef0537882c41f4588a339c821359",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "YshiPenShutiCL"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "YShiPen-ShutiCL S",
+   "source": "github-cjk",
+   "designer": "Steve-Yuu",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4555,
+    "sha256": "7053f85baad56f157aad86bf2fe64e42935394b9ddc0c166b6296bfc88054010",
+    "repo": "Steve-Yuu/YshiPen-Shuti",
+    "ref": "main"
+   },
+   "repo": "Steve-Yuu/YshiPen-Shuti",
+   "ref": "v1.401",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "YShiPenShutiCLS-Regular.ttf",
+     "size": 22966724,
+     "sha256": "1f2bbc9cd44284e944cbd8627a749cae7f6feca51165154fcb955ebe5b9d2e39",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "YShiPenShutiCLS"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "YshiPen-ShutiTC",
+   "source": "github-cjk",
+   "designer": "Steve-Yuu",
+   "categories": [
+    "HANDWRITING"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "OFL.txt",
+    "size": 4555,
+    "sha256": "7053f85baad56f157aad86bf2fe64e42935394b9ddc0c166b6296bfc88054010",
+    "repo": "Steve-Yuu/YshiPen-Shuti",
+    "ref": "main"
+   },
+   "repo": "Steve-Yuu/YshiPen-Shuti",
+   "ref": "v1.401",
+   "tags": [
+    "Script/Handwritten"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "YshiPenShutiTC-Regular.ttf",
+     "size": 23005452,
+     "sha256": "99dc8be6290e4a61b55d0c87a4ad19135b164286b35fe827ee62a277c401bbfe",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "YshiPenShutiTC"
+     ]
+    }
+   ]
+  },
+  {
+   "family": "Zhuque Fangsong (technical preview)",
+   "source": "github-cjk",
+   "designer": "TrionesType",
+   "categories": [
+    "SERIF"
+   ],
+   "subsets": [],
+   "languages": [
+    0
+   ],
+   "scripts": [
+    "Hans",
+    "Latn"
+   ],
+   "license": "OFL",
+   "license_file": {
+    "path": "LICENSE.txt",
+    "size": 4389,
+    "sha256": "66cc01ad4df62fca6936431a426104cb32a52ce8da49de9a7d643e02d7659043",
+    "repo": "TrionesType/zhuque",
+    "ref": "main"
+   },
+   "repo": "tanekfan/artcraft-font-index",
+   "ref": "main",
+   "tags": [
+    "Serif"
+   ],
+   "sample_script": "Hans",
+   "files": [
+    {
+     "path": "fonts/zhuque-fangsong/ZhuqueFangsong-Regular.ttf",
+     "size": 8824084,
+     "sha256": "558c62730844fe54ba220146ed62f859d4e2880188d92d985f8921c6e3743bc4",
+     "style": "normal",
+     "weight": 400,
+     "axes": [],
+     "postscript": [
+      "ZhuqueFangsong-Regular"
+     ]
+    }
+   ]
+  }
+ ]
+}
